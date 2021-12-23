@@ -2,12 +2,12 @@
 
 ## List of Enchantments:
 
--Burn Proctection
+-[Burn Protection](https://github.com/Killarexe/Enchantement-Expansion/wiki/Enchantements#burn-protection)
 
--Lucky
+-[Lucky](https://github.com/Killarexe/Enchantement-Expansion/wiki/Enchantements#lucky)
 
--Unlucky
+-[Unlucky](https://github.com/Killarexe/Enchantement-Expansion/wiki/Enchantements#unlucky)
 
--NoEffect
+-[NoEffect](https://github.com/Killarexe/Enchantement-Expansion/wiki/Enchantements#noeffect)
 
--RandomEffect
+-[RandomEffect](https://github.com/Killarexe/Enchantement-Expansion/wiki/Enchantements#randomeffect)
